@@ -1,0 +1,26 @@
+type
+         npm run start
+in terminal to start server
+
+to register select method post and here is Url
+POST http://localhost:5000/api/auth/register
+
+to login select method post and here is Url
+POST http://localhost:5000/api/auth/login
+
+create student
+POST http://localhost:5000/api/students
+
+get all students 
+GET http://localhost:5000/api/students
+
+get single student
+GET http://localhost:5000/api/students/:id(here put your student id)
+
+update student
+PUT http://localhost:5000/api/students/:id(here put your student id)
+
+delete student
+DELETE http://localhost:5000/api/students/:id(here put your student id)
+
+project assignment by Umar
